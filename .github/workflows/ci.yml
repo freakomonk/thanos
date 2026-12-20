@@ -18,12 +18,18 @@ jobs:
       - run: ruff format --check python/thanos python/tests
 
   python-test:
-    runs-on: ubuntu-latest
     strategy:
       # Floor + latest supported version — catches "works on latest, broke
       # the floor" bugs without paying for a full version sweep.
       matrix:
-        python-version: ["3.9", "3.12"]
+        include:
+          # ubuntu-latest (currently 26.04) dropped Python 3.9 builds;
+          # pin the floor leg to 22.04, which still has them.
+          - python-version: "3.9"
+            os: ubuntu-22.04
+          - python-version: "3.12"
+            os: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
