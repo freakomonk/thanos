@@ -43,6 +43,7 @@ jobs:
         with:
           node-version: "22"
       - run: npm install
+      - run: npm run sync-pricing
       - run: npm run lint
 
   js-test:
