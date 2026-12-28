@@ -297,12 +297,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.034,
-          "outputPerMTok": 0.6
+          "inputPerMTok": 0.02,
+          "outputPerMTok": 0.1
         }
       ],
       "cache": {
-        "readPerMTok": 0.0165
+        "readPerMTok": 0.018
       }
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -311,12 +311,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.55,
-          "outputPerMTok": 1.4
+          "inputPerMTok": 0.21,
+          "outputPerMTok": 1.1
         }
       ],
       "cache": {
-        "readPerMTok": 0.077
+        "readPerMTok": 0.0021
       }
     },
     "openrouter/~deepseek/deepseek-pro-latest": {
@@ -325,12 +325,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.66,
-          "outputPerMTok": 1.98
+          "inputPerMTok": 1.32,
+          "outputPerMTok": 3.96
         }
       ],
       "cache": {
-        "readPerMTok": 0.022
+        "readPerMTok": 0.044
       }
     },
     "openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -431,32 +431,32 @@
         "readPerMTok": 0.182
       }
     },
-    "openrouter/~moonshotai/kimi-latest:tee": {
-      "provider": "openrouter",
-      "contextWindow": 1048576,
-      "tiers": [
-        {
-          "maxTokens": 1048576,
-          "inputPerMTok": 1.85,
-          "outputPerMTok": 9.5
-        }
-      ],
-      "cache": {
-        "readPerMTok": 0.140045
-      }
-    },
     "openrouter/~moonshotai/kimi-pro-latest": {
       "provider": "openrouter",
       "contextWindow": 1048576,
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.207,
-          "outputPerMTok": 8.1
+          "inputPerMTok": 0.3,
+          "outputPerMTok": 8
         }
       ],
       "cache": {
-        "readPerMTok": 0.155
+        "readPerMTok": 0.15
+      }
+    },
+    "openrouter/~moonshotai/kimi-pro-latest:tee": {
+      "provider": "openrouter",
+      "contextWindow": 1048576,
+      "tiers": [
+        {
+          "maxTokens": 1048576,
+          "inputPerMTok": 2.7,
+          "outputPerMTok": 13.5
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.27
       }
     },
     "openrouter/~openai/gpt-astra-latest": {
@@ -575,12 +575,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.042,
-          "outputPerMTok": 0.184
+          "inputPerMTok": 0.075,
+          "outputPerMTok": 0.25
         }
       ],
       "cache": {
-        "readPerMTok": 0.041
+        "readPerMTok": 0.015
       }
     },
     "openrouter/~z-ai/glm-flash-latest:tee": {
@@ -621,6 +621,20 @@
           "outputPerMTok": 0
         }
       ]
+    },
+    "openrouter/~z-ai/glm-latest:tee": {
+      "provider": "openrouter",
+      "contextWindow": 1048576,
+      "tiers": [
+        {
+          "maxTokens": 1048576,
+          "inputPerMTok": 1.8,
+          "outputPerMTok": 5.75
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.45
+      }
     },
     "openrouter/aion-labs/aion-2.0": {
       "provider": "openrouter",
@@ -724,7 +738,7 @@
         {
           "maxTokens": 1048576,
           "inputPerMTok": 0.5,
-          "outputPerMTok": 1.5
+          "outputPerMTok": 1.337
         }
       ],
       "cache": {
@@ -737,12 +751,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.85,
-          "outputPerMTok": 2.65
+          "inputPerMTok": 1.6,
+          "outputPerMTok": 5.05
         }
       ],
       "cache": {
-        "readPerMTok": 0.028475
+        "readPerMTok": 0.0544
       }
     },
     "openrouter/amazon/nova-2-lite-v1": {
@@ -999,21 +1013,6 @@
         "readPerMTok": 1.5
       }
     },
-    "openrouter/anthropic/claude-opus-4.1:batch": {
-      "provider": "openrouter",
-      "contextWindow": 200000,
-      "tiers": [
-        {
-          "maxTokens": 200000,
-          "inputPerMTok": 7.5,
-          "outputPerMTok": 37.5
-        }
-      ],
-      "cache": {
-        "writePerMTok": 9.375,
-        "readPerMTok": 0.75
-      }
-    },
     "openrouter/anthropic/claude-opus-4.5": {
       "provider": "openrouter",
       "contextWindow": 200000,
@@ -1194,6 +1193,36 @@
         "readPerMTok": 0.1
       }
     },
+    "openrouter/anthropic/claude-opus-5.6": {
+      "provider": "openrouter",
+      "contextWindow": 1000000,
+      "tiers": [
+        {
+          "maxTokens": 1000000,
+          "inputPerMTok": 4,
+          "outputPerMTok": 20
+        }
+      ],
+      "cache": {
+        "writePerMTok": 5,
+        "readPerMTok": 0.2
+      }
+    },
+    "openrouter/anthropic/claude-opus-5.6:batch": {
+      "provider": "openrouter",
+      "contextWindow": 1000000,
+      "tiers": [
+        {
+          "maxTokens": 1000000,
+          "inputPerMTok": 2,
+          "outputPerMTok": 10
+        }
+      ],
+      "cache": {
+        "writePerMTok": 2.5,
+        "readPerMTok": 0.1
+      }
+    },
     "openrouter/anthropic/claude-sonnet-4.5": {
       "provider": "openrouter",
       "contextWindow": 1000000,
@@ -1285,6 +1314,36 @@
       }
     },
     "openrouter/anthropic/claude-sonnet-5.5:batch": {
+      "provider": "openrouter",
+      "contextWindow": 1000000,
+      "tiers": [
+        {
+          "maxTokens": 1000000,
+          "inputPerMTok": 1,
+          "outputPerMTok": 5
+        }
+      ],
+      "cache": {
+        "writePerMTok": 1.25,
+        "readPerMTok": 0.05
+      }
+    },
+    "openrouter/anthropic/claude-sonnet-5.6": {
+      "provider": "openrouter",
+      "contextWindow": 1000000,
+      "tiers": [
+        {
+          "maxTokens": 1000000,
+          "inputPerMTok": 2,
+          "outputPerMTok": 10
+        }
+      ],
+      "cache": {
+        "writePerMTok": 2.5,
+        "readPerMTok": 0.1
+      }
+    },
+    "openrouter/anthropic/claude-sonnet-5.6:batch": {
       "provider": "openrouter",
       "contextWindow": 1000000,
       "tiers": [
@@ -1529,6 +1588,20 @@
         }
       ]
     },
+    "openrouter/deepseek/deepseek-v3.2:tee": {
+      "provider": "openrouter",
+      "contextWindow": 163840,
+      "tiers": [
+        {
+          "maxTokens": 163840,
+          "inputPerMTok": 1.42,
+          "outputPerMTok": 4.7
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.2982
+      }
+    },
     "openrouter/deepseek/deepseek-v4-flash": {
       "provider": "openrouter",
       "contextWindow": 1048576,
@@ -1582,7 +1655,7 @@
         }
       ],
       "cache": {
-        "readPerMTok": 0.00686
+        "readPerMTok": 0.0069
       }
     },
     "openrouter/deepseek/deepseek-v4-pro": {
@@ -1591,8 +1664,8 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.881228,
-          "outputPerMTok": 1.5082
+          "inputPerMTok": 0.89,
+          "outputPerMTok": 1.5069
         }
       ],
       "cache": {
@@ -1605,12 +1678,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.66,
-          "outputPerMTok": 1.98
+          "inputPerMTok": 1.32,
+          "outputPerMTok": 3.96
         }
       ],
       "cache": {
-        "readPerMTok": 0.022
+        "readPerMTok": 0.044
       }
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
@@ -1620,7 +1693,7 @@
         {
           "maxTokens": 1048576,
           "inputPerMTok": 0.05,
-          "outputPerMTok": 0.48
+          "outputPerMTok": 0.24
         }
       ],
       "cache": {
@@ -1633,12 +1706,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.098,
-          "outputPerMTok": 0.294
+          "inputPerMTok": 0.04,
+          "outputPerMTok": 0.3
         }
       ],
       "cache": {
-        "readPerMTok": 0.00294
+        "readPerMTok": 0.0111
       }
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -1675,12 +1748,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.034,
-          "outputPerMTok": 0.6
+          "inputPerMTok": 0.02,
+          "outputPerMTok": 0.1
         }
       ],
       "cache": {
-        "readPerMTok": 0.0165
+        "readPerMTok": 0.018
       }
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -1689,12 +1762,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.05,
-          "outputPerMTok": 0.15
+          "inputPerMTok": 0.023,
+          "outputPerMTok": 0.135
         }
       ],
       "cache": {
-        "readPerMTok": 0
+        "readPerMTok": 0.001
       }
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -1703,12 +1776,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.55,
-          "outputPerMTok": 1.4
+          "inputPerMTok": 0.21,
+          "outputPerMTok": 1.1
         }
       ],
       "cache": {
-        "readPerMTok": 0.077
+        "readPerMTok": 0.0021
       }
     },
     "openrouter/deepseek/deepseek-v4.1-flash:batch": {
@@ -1783,21 +1856,6 @@
         "readPerMTok": 0.01
       }
     },
-    "openrouter/google/gemini-2.5-pro-preview": {
-      "provider": "openrouter",
-      "contextWindow": 1048576,
-      "tiers": [
-        {
-          "maxTokens": 1048576,
-          "inputPerMTok": 1.25,
-          "outputPerMTok": 10
-        }
-      ],
-      "cache": {
-        "writePerMTok": 0.375,
-        "readPerMTok": 0.125
-      }
-    },
     "openrouter/google/gemini-3-flash-preview": {
       "provider": "openrouter",
       "contextWindow": 1048576,
@@ -1839,38 +1897,12 @@
         "readPerMTok": 0.2
       }
     },
-    "openrouter/google/gemini-3-pro-image-preview": {
-      "provider": "openrouter",
-      "contextWindow": 65536,
-      "tiers": [
-        {
-          "maxTokens": 65536,
-          "inputPerMTok": 2,
-          "outputPerMTok": 12
-        }
-      ],
-      "cache": {
-        "writePerMTok": 0.375,
-        "readPerMTok": 0.2
-      }
-    },
     "openrouter/google/gemini-3.1-flash-image": {
       "provider": "openrouter",
       "contextWindow": 131072,
       "tiers": [
         {
           "maxTokens": 131072,
-          "inputPerMTok": 0.5,
-          "outputPerMTok": 3
-        }
-      ]
-    },
-    "openrouter/google/gemini-3.1-flash-image-preview": {
-      "provider": "openrouter",
-      "contextWindow": 65536,
-      "tiers": [
-        {
-          "maxTokens": 65536,
           "inputPerMTok": 0.5,
           "outputPerMTok": 3
         }
@@ -1915,21 +1947,6 @@
       "cache": {
         "writePerMTok": 0,
         "readPerMTok": 0.0125
-      }
-    },
-    "openrouter/google/gemini-3.1-flash-lite-preview": {
-      "provider": "openrouter",
-      "contextWindow": 1048576,
-      "tiers": [
-        {
-          "maxTokens": 1048576,
-          "inputPerMTok": 0.25,
-          "outputPerMTok": 1.5
-        }
-      ],
-      "cache": {
-        "writePerMTok": 0.083333,
-        "readPerMTok": 0.025
       }
     },
     "openrouter/google/gemini-3.1-flash-lite:batch": {
@@ -2312,6 +2329,21 @@
         }
       ]
     },
+    "openrouter/google/gemini-nano-banana-3:batch": {
+      "provider": "openrouter",
+      "contextWindow": 131072,
+      "tiers": [
+        {
+          "maxTokens": 131072,
+          "inputPerMTok": 0.75,
+          "outputPerMTok": 3.75
+        }
+      ],
+      "cache": {
+        "writePerMTok": 0,
+        "readPerMTok": 0.075
+      }
+    },
     "openrouter/google/gemini-omni-1.1-flash": {
       "provider": "openrouter",
       "contextWindow": 131072,
@@ -2387,12 +2419,12 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.05625,
-          "outputPerMTok": 0.16875
+          "inputPerMTok": 0.075,
+          "outputPerMTok": 0.225
         }
       ],
       "cache": {
-        "readPerMTok": 0.028125
+        "readPerMTok": 0.0375
       }
     },
     "openrouter/google/gemma-4-26b-a4b-it:free": {
@@ -2426,10 +2458,13 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.2,
-          "outputPerMTok": 0.4
+          "inputPerMTok": 0.06,
+          "outputPerMTok": 0.1
         }
-      ]
+      ],
+      "cache": {
+        "readPerMTok": 0.03
+      }
     },
     "openrouter/google/gemma-4-31b-it:free": {
       "provider": "openrouter",
@@ -2448,12 +2483,12 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.096,
-          "outputPerMTok": 0.296
+          "inputPerMTok": 0.095,
+          "outputPerMTok": 0.29
         }
       ],
       "cache": {
-        "readPerMTok": 0.05664
+        "readPerMTok": 0.05605
       }
     },
     "openrouter/google/lyria-3-clip-preview": {
@@ -2514,32 +2549,18 @@
         "readPerMTok": 0.015
       }
     },
-    "openrouter/inclusionai/ling-3.0-flash": {
-      "provider": "openrouter",
-      "contextWindow": 262144,
-      "tiers": [
-        {
-          "maxTokens": 262144,
-          "inputPerMTok": 0.021,
-          "outputPerMTok": 0.063
-        }
-      ],
-      "cache": {
-        "readPerMTok": 0.0042
-      }
-    },
     "openrouter/inclusionai/ling-3.1-flash": {
       "provider": "openrouter",
       "contextWindow": 1048576,
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.075,
-          "outputPerMTok": 0.225
+          "inputPerMTok": 0.4,
+          "outputPerMTok": 1.2
         }
       ],
       "cache": {
-        "readPerMTok": 0.015
+        "readPerMTok": 0.08
       }
     },
     "openrouter/inclusionai/ling-3.2-air": {
@@ -2618,8 +2639,8 @@
       "tiers": [
         {
           "maxTokens": 32000,
-          "inputPerMTok": 3.2,
-          "outputPerMTok": 17.6
+          "inputPerMTok": 4,
+          "outputPerMTok": 22
         }
       ]
     },
@@ -2693,13 +2714,10 @@
       "tiers": [
         {
           "maxTokens": 131072,
-          "inputPerMTok": 0.05,
-          "outputPerMTok": 0.08
+          "inputPerMTok": 0.02,
+          "outputPerMTok": 0.04
         }
-      ],
-      "cache": {
-        "readPerMTok": 0.025
-      }
+      ]
     },
     "openrouter/meta-llama/llama-3.2-3b-instruct": {
       "provider": "openrouter",
@@ -2802,6 +2820,20 @@
       ],
       "cache": {
         "readPerMTok": 0.04
+      }
+    },
+    "openrouter/meta/muse-glimmer-1.5:tee": {
+      "provider": "openrouter",
+      "contextWindow": 1048576,
+      "tiers": [
+        {
+          "maxTokens": 1048576,
+          "inputPerMTok": 0.3,
+          "outputPerMTok": 1.2
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.039
       }
     },
     "openrouter/meta/muse-glimmer-30b": {
@@ -2972,12 +3004,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.15,
-          "outputPerMTok": 0.6
+          "inputPerMTok": 0.075,
+          "outputPerMTok": 0.3
         }
       ],
       "cache": {
-        "readPerMTok": 0.015
+        "readPerMTok": 0.0075
       }
     },
     "openrouter/minimax/minimax-m4": {
@@ -3115,10 +3147,7 @@
           "inputPerMTok": 0.5,
           "outputPerMTok": 1.5
         }
-      ],
-      "cache": {
-        "readPerMTok": 0.05
-      }
+      ]
     },
     "openrouter/mistralai/mistral-large-2512:batch": {
       "provider": "openrouter",
@@ -3180,6 +3209,20 @@
           "outputPerMTok": 0.03
         }
       ]
+    },
+    "openrouter/mistralai/mistral-nemo:tee": {
+      "provider": "openrouter",
+      "contextWindow": 131072,
+      "tiers": [
+        {
+          "maxTokens": 131072,
+          "inputPerMTok": 0.03,
+          "outputPerMTok": 0.03
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.015
+      }
     },
     "openrouter/mistralai/mistral-small-24b-instruct-2501": {
       "provider": "openrouter",
@@ -3273,12 +3316,12 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.5,
-          "outputPerMTok": 2.5
+          "inputPerMTok": 0.6,
+          "outputPerMTok": 3
         }
       ],
       "cache": {
-        "readPerMTok": 0.15
+        "readPerMTok": 0.1
       }
     },
     "openrouter/moonshotai/kimi-k2.6": {
@@ -3301,12 +3344,12 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.63,
-          "outputPerMTok": 3.5
+          "inputPerMTok": 0.8892,
+          "outputPerMTok": 4.3
         }
       ],
       "cache": {
-        "readPerMTok": 0.15
+        "readPerMTok": 0.2099
       }
     },
     "openrouter/moonshotai/kimi-k3": {
@@ -3337,32 +3380,18 @@
         "readPerMTok": 0.228
       }
     },
-    "openrouter/moonshotai/kimi-k3:tee": {
-      "provider": "openrouter",
-      "contextWindow": 1048576,
-      "tiers": [
-        {
-          "maxTokens": 1048576,
-          "inputPerMTok": 1.85,
-          "outputPerMTok": 9.5
-        }
-      ],
-      "cache": {
-        "readPerMTok": 0.140045
-      }
-    },
     "openrouter/moonshotai/kimi-k3.1-pro": {
       "provider": "openrouter",
       "contextWindow": 1048576,
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.207,
-          "outputPerMTok": 8.1
+          "inputPerMTok": 0.3,
+          "outputPerMTok": 8
         }
       ],
       "cache": {
-        "readPerMTok": 0.155
+        "readPerMTok": 0.15
       }
     },
     "openrouter/moonshotai/kimi-k3.1-pro:batch": {
@@ -3377,6 +3406,34 @@
       ],
       "cache": {
         "readPerMTok": 0.1
+      }
+    },
+    "openrouter/moonshotai/kimi-k3.1-pro:tee": {
+      "provider": "openrouter",
+      "contextWindow": 1048576,
+      "tiers": [
+        {
+          "maxTokens": 1048576,
+          "inputPerMTok": 2.7,
+          "outputPerMTok": 13.5
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.27
+      }
+    },
+    "openrouter/moonshotai/kimi-k3.2-flash": {
+      "provider": "openrouter",
+      "contextWindow": 1048576,
+      "tiers": [
+        {
+          "maxTokens": 1048576,
+          "inputPerMTok": 0.3,
+          "outputPerMTok": 1.2
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.006
       }
     },
     "openrouter/morph/morph-v3-fast": {
@@ -3440,34 +3497,6 @@
         "readPerMTok": 0.012
       }
     },
-    "openrouter/nousresearch/hermes-4-405b": {
-      "provider": "openrouter",
-      "contextWindow": 131072,
-      "tiers": [
-        {
-          "maxTokens": 131072,
-          "inputPerMTok": 1,
-          "outputPerMTok": 3
-        }
-      ],
-      "cache": {
-        "readPerMTok": 0.2
-      }
-    },
-    "openrouter/nvidia/nemotron-3-nano-30b-a3b": {
-      "provider": "openrouter",
-      "contextWindow": 262144,
-      "tiers": [
-        {
-          "maxTokens": 262144,
-          "inputPerMTok": 0.06,
-          "outputPerMTok": 0.24
-        }
-      ],
-      "cache": {
-        "readPerMTok": 0.012
-      }
-    },
     "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
       "provider": "openrouter",
       "contextWindow": 256000,
@@ -3521,8 +3550,8 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.02,
-          "outputPerMTok": 0.096
+          "inputPerMTok": 0.05,
+          "outputPerMTok": 0.16
         }
       ],
       "cache": {
@@ -4198,13 +4227,13 @@
       "tiers": [
         {
           "maxTokens": 1050000,
-          "inputPerMTok": 5,
-          "outputPerMTok": 30
+          "inputPerMTok": 5.5,
+          "outputPerMTok": 33
         }
       ],
       "cache": {
-        "writePerMTok": 6.25,
-        "readPerMTok": 0.5
+        "writePerMTok": 6.875,
+        "readPerMTok": 0.55
       }
     },
     "openrouter/openai/gpt-5.6-sol-pro": {
@@ -4672,6 +4701,21 @@
         "readPerMTok": 0.2
       }
     },
+    "openrouter/openai/gpt-6.2-cyber": {
+      "provider": "openrouter",
+      "contextWindow": 1050000,
+      "tiers": [
+        {
+          "maxTokens": 1050000,
+          "inputPerMTok": 40,
+          "outputPerMTok": 200
+        }
+      ],
+      "cache": {
+        "writePerMTok": 50,
+        "readPerMTok": 2
+      }
+    },
     "openrouter/openai/gpt-6.2-sol": {
       "provider": "openrouter",
       "contextWindow": 1050000,
@@ -4804,13 +4848,10 @@
       "tiers": [
         {
           "maxTokens": 131072,
-          "inputPerMTok": 0.037,
-          "outputPerMTok": 0.17
+          "inputPerMTok": 0.09,
+          "outputPerMTok": 0.36
         }
-      ],
-      "cache": {
-        "readPerMTok": 0.0185
-      }
+      ]
     },
     "openrouter/openai/gpt-oss-120b:batch": {
       "provider": "openrouter",
@@ -4822,6 +4863,20 @@
           "outputPerMTok": 0.136
         }
       ]
+    },
+    "openrouter/openai/gpt-oss-120b:tee": {
+      "provider": "openrouter",
+      "contextWindow": 131072,
+      "tiers": [
+        {
+          "maxTokens": 131072,
+          "inputPerMTok": 0.12,
+          "outputPerMTok": 0.5
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.042
+      }
     },
     "openrouter/openai/gpt-oss-20b": {
       "provider": "openrouter",
@@ -4952,6 +5007,17 @@
       "cache": {
         "readPerMTok": 0.03
       }
+    },
+    "openrouter/particle-ai/particle-1:free": {
+      "provider": "openrouter",
+      "contextWindow": 1048576,
+      "tiers": [
+        {
+          "maxTokens": 1048576,
+          "inputPerMTok": 0,
+          "outputPerMTok": 0
+        }
+      ]
     },
     "openrouter/perceptron/perceptron-mk1": {
       "provider": "openrouter",
@@ -5151,10 +5217,13 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.09,
-          "outputPerMTok": 0.55
+          "inputPerMTok": 0.14,
+          "outputPerMTok": 0.8
         }
-      ]
+      ],
+      "cache": {
+        "readPerMTok": 0.05
+      }
     },
     "openrouter/qwen/qwen3-30b-a3b": {
       "provider": "openrouter",
@@ -5173,12 +5242,23 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.1,
+          "inputPerMTok": 0.09,
           "outputPerMTok": 0.3
+        }
+      ]
+    },
+    "openrouter/qwen/qwen3-30b-a3b-instruct-2507:tee": {
+      "provider": "openrouter",
+      "contextWindow": 262144,
+      "tiers": [
+        {
+          "maxTokens": 262144,
+          "inputPerMTok": 0.1,
+          "outputPerMTok": 0.32
         }
       ],
       "cache": {
-        "readPerMTok": 0.1
+        "readPerMTok": 0.05
       }
     },
     "openrouter/qwen/qwen3-32b": {
@@ -5246,19 +5326,30 @@
         "readPerMTok": 0.07
       }
     },
+    "openrouter/qwen/qwen3-coder-next:tee": {
+      "provider": "openrouter",
+      "contextWindow": 262144,
+      "tiers": [
+        {
+          "maxTokens": 262144,
+          "inputPerMTok": 0.11,
+          "outputPerMTok": 0.8
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.0495
+      }
+    },
     "openrouter/qwen/qwen3-next-80b-a3b-instruct": {
       "provider": "openrouter",
       "contextWindow": 262144,
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.1,
+          "inputPerMTok": 0.09,
           "outputPerMTok": 1.1
         }
-      ],
-      "cache": {
-        "readPerMTok": 0.07
-      }
+      ]
     },
     "openrouter/qwen/qwen3-vl-235b-a22b-instruct": {
       "provider": "openrouter",
@@ -5284,6 +5375,20 @@
           "outputPerMTok": 0.6
         }
       ]
+    },
+    "openrouter/qwen/qwen3-vl-30b-a3b-instruct:tee": {
+      "provider": "openrouter",
+      "contextWindow": 262144,
+      "tiers": [
+        {
+          "maxTokens": 262144,
+          "inputPerMTok": 0.17,
+          "outputPerMTok": 0.65
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.085
+      }
     },
     "openrouter/qwen/qwen3-vl-8b-instruct": {
       "provider": "openrouter",
@@ -5341,12 +5446,12 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.065,
-          "outputPerMTok": 0.75
+          "inputPerMTok": 0.14,
+          "outputPerMTok": 1
         }
       ],
       "cache": {
-        "readPerMTok": 0.0325
+        "readPerMTok": 0.05
       }
     },
     "openrouter/qwen/qwen3.5-397b-a17b": {
@@ -5355,12 +5460,12 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.45,
-          "outputPerMTok": 3
+          "inputPerMTok": 0.5,
+          "outputPerMTok": 3.6
         }
       ],
       "cache": {
-        "readPerMTok": 0.22
+        "readPerMTok": 0.3
       }
     },
     "openrouter/qwen/qwen3.5-9b": {
@@ -5410,7 +5515,8 @@
         }
       ],
       "cache": {
-        "writePerMTok": 0.375
+        "writePerMTok": 0.375,
+        "readPerMTok": 0.03
       }
     },
     "openrouter/qwen/qwen3.6-27b": {
@@ -5466,7 +5572,8 @@
         }
       ],
       "cache": {
-        "writePerMTok": 0.234375
+        "writePerMTok": 0.234375,
+        "readPerMTok": 0.01875
       }
     },
     "openrouter/qwen/qwen3.6-plus": {
@@ -5480,7 +5587,8 @@
         }
       ],
       "cache": {
-        "writePerMTok": 0.40625
+        "writePerMTok": 0.40625,
+        "readPerMTok": 0.0325
       }
     },
     "openrouter/qwen/qwen3.7-flash": {
@@ -5587,12 +5695,12 @@
       "tiers": [
         {
           "maxTokens": 262144,
-          "inputPerMTok": 0.075,
-          "outputPerMTok": 1.56
+          "inputPerMTok": 0.04,
+          "outputPerMTok": 1.25
         }
       ],
       "cache": {
-        "readPerMTok": 0.0204
+        "readPerMTok": 0.01632
       }
     },
     "openrouter/qwen/qwen3.8-flash": {
@@ -5904,13 +6012,13 @@
         }
       ]
     },
-    "openrouter/scaledown/toolcall-fast:free": {
+    "openrouter/scaledown/toolcall-fast": {
       "provider": "openrouter",
       "contextWindow": 100000,
       "tiers": [
         {
           "maxTokens": 100000,
-          "inputPerMTok": 0,
+          "inputPerMTok": 0.04,
           "outputPerMTok": 0
         }
       ]
@@ -5952,6 +6060,20 @@
       ],
       "cache": {
         "readPerMTok": 0.1
+      }
+    },
+    "openrouter/subquadratic/subq-savant-1.5": {
+      "provider": "openrouter",
+      "contextWindow": 4194304,
+      "tiers": [
+        {
+          "maxTokens": 4194304,
+          "inputPerMTok": 0.05,
+          "outputPerMTok": 0.25
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.005
       }
     },
     "openrouter/tencent/hy-mt2-1.8b": {
@@ -6007,12 +6129,40 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.07,
-          "outputPerMTok": 0.281
+          "inputPerMTok": 0.035,
+          "outputPerMTok": 0.1405
         }
       ],
       "cache": {
-        "readPerMTok": 0.003
+        "readPerMTok": 0.0015
+      }
+    },
+    "openrouter/tencent/hy4.1-flash": {
+      "provider": "openrouter",
+      "contextWindow": 1048576,
+      "tiers": [
+        {
+          "maxTokens": 1048576,
+          "inputPerMTok": 0.035,
+          "outputPerMTok": 0.1405
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.0015
+      }
+    },
+    "openrouter/tencent/hy4.1-flash:tee": {
+      "provider": "openrouter",
+      "contextWindow": 1048576,
+      "tiers": [
+        {
+          "maxTokens": 1048576,
+          "inputPerMTok": 0.6,
+          "outputPerMTok": 2.4
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.06
       }
     },
     "openrouter/thedrummer/cydonia-24b-v4.1": {
@@ -6110,18 +6260,18 @@
         "readPerMTok": 0.03
       }
     },
-    "openrouter/thinkingmachines/inkling-small": {
+    "openrouter/thinkingmachines/inkling-2-small:tee": {
       "provider": "openrouter",
       "contextWindow": 524288,
       "tiers": [
         {
           "maxTokens": 524288,
-          "inputPerMTok": 0.45,
-          "outputPerMTok": 1.2
+          "inputPerMTok": 0.3,
+          "outputPerMTok": 1
         }
       ],
       "cache": {
-        "readPerMTok": 0.1
+        "readPerMTok": 0.03
       }
     },
     "openrouter/thinkingmachines/inkling-small:batch": {
@@ -6485,12 +6635,12 @@
       "tiers": [
         {
           "maxTokens": 204800,
-          "inputPerMTok": 0.94,
-          "outputPerMTok": 2.95
+          "inputPerMTok": 1.95,
+          "outputPerMTok": 6.2
         }
       ],
       "cache": {
-        "readPerMTok": 0.17014
+        "readPerMTok": 0.312
       }
     },
     "openrouter/z-ai/glm-5.1:tee": {
@@ -6499,12 +6649,12 @@
       "tiers": [
         {
           "maxTokens": 202752,
-          "inputPerMTok": 0.94,
-          "outputPerMTok": 2.95
+          "inputPerMTok": 1.95,
+          "outputPerMTok": 6.2
         }
       ],
       "cache": {
-        "readPerMTok": 0.17014
+        "readPerMTok": 0.312
       }
     },
     "openrouter/z-ai/glm-5.2": {
@@ -6527,12 +6677,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.0697,
-          "outputPerMTok": 1.4
+          "inputPerMTok": 0.45,
+          "outputPerMTok": 2
         }
       ],
       "cache": {
-        "readPerMTok": 0.0689
+        "readPerMTok": 0
       }
     },
     "openrouter/z-ai/glm-5.3-flash": {
@@ -6541,12 +6691,12 @@
       "tiers": [
         {
           "maxTokens": 1048576,
-          "inputPerMTok": 0.042,
-          "outputPerMTok": 0.184
+          "inputPerMTok": 0.075,
+          "outputPerMTok": 0.25
         }
       ],
       "cache": {
-        "readPerMTok": 0.041
+        "readPerMTok": 0.015
       }
     },
     "openrouter/z-ai/glm-5.3-flash:batch": {
@@ -6643,6 +6793,20 @@
           "outputPerMTok": 0
         }
       ]
+    },
+    "openrouter/z-ai/glm-5.3:tee": {
+      "provider": "openrouter",
+      "contextWindow": 1048576,
+      "tiers": [
+        {
+          "maxTokens": 1048576,
+          "inputPerMTok": 1.8,
+          "outputPerMTok": 5.75
+        }
+      ],
+      "cache": {
+        "readPerMTok": 0.45
+      }
     },
     "openrouter/z-ai/glm-5.4": {
       "provider": "openrouter",
